@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mechanicjobs.eu/sitemap.xml
